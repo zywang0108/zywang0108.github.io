@@ -52,7 +52,7 @@
 % \github{github.com/KevinDennyII} 
 
 \extrainfo{
-  \href{https://www.linkedin.com/in/zhongyuanwang}{linkedin.com/in/zhongyuanwang}
+  \href{https://www.linkedin.com/in/zhongyuanwang}{linkedin.com/in/zhongyuanwang} \quad $\cdot$ \quad \href{https://zywang0108.github.io}{zywang0108.github.io}
 }
 
 
@@ -61,43 +61,44 @@
 \makecvtitle
 \vspace{-2em}
 \begin{center}
-\textit{Founding ML Scientist specializing in Agentic AI, LLM systems, and ML. Patent applications and enterprise PoC conversions.}
+\textit{AI \& ML Scientist (UCL MSc, KCL BSc) specializing in Agentic AI, LLM systems, GPU/MLOps infrastructure, and financial/quantitative ML.}
 \end{center}
 
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 \section{Work Experiences}
-\cventry{2024 -- Jul 2026}{Founding ML Scientist}{RaptorX.AI, Remote}{}{}{
+\cventry{Jul 2026 -- Present}{Independent AI \& Quantitative Systems Engineer}{Self-Employed, Remote}{}{}{
 \begin{itemize}
-\item Built a production-style AI engineering workflow for bank fraud alert investigation, covering orchestration, guardrails, case management, evidence/report generation, model training, evaluation, and MLOps
+\item Architected and deployed an automated multi-sleeve quantitative research and live execution platform in Python (US equities \& index futures), operating live capital under strict zero-margin and drawdown-control constraints
+\item Built a forensic backtest and statistical validation harness enforcing strictly causal data sanitization, tiered transaction/slippage stress testing, permutation/placebo testing, and deflated Sharpe governance
+\item Developed modular AI Agent workflows to automate research auditing, anomaly detection, and reporting pipelines
+\end{itemize}
+}
+\cventry{Feb 2024 -- Jul 2026}{Founding ML Scientist}{RaptorX.AI, Remote}{}{}{
+\begin{itemize}
+\item Built a production-style Agentic Engineering workflow for bank fraud alert investigation, covering Agent Loop orchestration, context management, guardrails, case management, evidence/report generation, SFT/RLVR/RLHF, evaluation, and MLOps
 \item Built criteria-driven multi-agent systems for paper/patent production; owned technical direction, experiment validation, drafting, counsel handoff, and auditability
 \item Designed and implemented multiple GCN-based models to improve the analysis and identification of fraud risks in financial networks
-\item Converted PoCs into signed enterprise customers.
+\item Converted PoCs into signed enterprise customers across the US, India, and the Gulf
 \end{itemize}
 }
 \cventry{2021 -- 2024}{Senior Engineer, AI \& Data Platform for Autonomous Driving}{Lotus Tech (Geely Group), Hangzhou, China}{}{}
 {
 \begin{itemize}
-\item Led an in-house video anonymization pipeline from vehicle data ingestion through data-center processing for fleet-scale autonomous-driving data
-\item Trained and deployed face/license-plate detection across large-scale video datasets, achieving high recall for privacy-sensitive objects
-\item Built a Kubernetes-based GPU scheduling platform for PyTorch workloads on multi-GPU infrastructure, improving utilization and reducing cloud costs
-\item Optimized GPU-accelerated batch inference for fleet-scale video processing, reducing latency and improving throughput
-\item Replaced third-party vendors with an internal ML platform, reducing costs while supporting GDPR/PIPL compliance
+\item Led an in-house video anonymization pipeline from vehicle data ingestion through data-center processing, supporting 80+ TB/day fleet-scale autonomous-driving data
+\item Trained and deployed YOLOv5-based face/license-plate detection across 10M+ frames, achieving 90\%+ recall for privacy-sensitive objects
+\item Built a Volcano-based Kubernetes GPU scheduling platform for PyTorch workloads on a local 64-GPU NVIDIA A100 80GB cluster (8 nodes $\times$ 8 GPUs), improving utilization and saving $\sim$RMB 4M/year versus Alibaba Cloud
+\item Optimized GPU-accelerated batch inference for fleet-scale video processing, reducing latency 30\% and improving throughput
+\item Replaced third-party vendors with an internal ML platform, saving $\sim$\$1M/year while supporting GDPR/PIPL compliance
 \end{itemize}
 }
-\cventry{2020 -- 2021}{Independent ML Study \& Graph-ML Projects}{}{}{}{
-\begin{itemize}
-\item Self-directed study of graph machine learning: implemented GNN models for node classification and link prediction on public Kaggle datasets
-\end{itemize}
-}
-\vspace{-0.45em}
 \cventry{2020}{Software Development Engineer, Financial Anti-Fraud}{DataVisor, Shanghai, China}{}{}
 {
 \begin{itemize}
 \item \textbf{Production Fraud Detection for Top-Tier Commercial Bank:}
   \begin{itemize}
-    \item Built an unsupervised loan application fraud model combining GNN and traditional ML across behavioral, device, and transaction signals
-    \item Contributed to enterprise contract wins through technical leadership and client demonstrations
+    \item Built an unsupervised loan application fraud model combining GNN and traditional ML across behavioral, device, third-party credit, and raw transaction signals
+    \item Directly contributed to securing a \$500,000 enterprise contract through technical leadership and client demonstrations
   \end{itemize}
 \end{itemize}
 }
@@ -112,16 +113,15 @@ This work laid the foundation for applying GNNs to financial fraud detection at 
 
 \section{Patents \& Publications}
 \cvitem{}{\textbf{Patents} (inventor): applications spanning graph-based fraud detection and LLM/agent systems.}
-\cvitem{}{\textbf{Publications} (first author; all under review):
+\cvitem{}{\textbf{Publications} (first author, arXiv preprints):
 \begin{itemize}
-\item When the Tool Decides: LLM Agents Defer Blindly to GNN Tools (TMLR; arXiv:2606.14476)
-\item LLM Features Can Hurt GNNs: Concatenation Interference on Homophilous Graph Benchmarks (TMLR; arXiv:2606.17579)
-\item How Much Do Deep GNNs Actually Help? Decomposing Depth, Features, and Structure (NeurIPS 2026 E\&D)
+\item When the Tool Decides: LLM Agents Defer Blindly to Graph Neural Network Tools, and Stronger Backbones Defer More (\href{https://arxiv.org/abs/2606.14476}{arXiv:2606.14476}, Jun 2026)
+\item LLM Features Can Hurt GNNs: Concatenation Interference on Homophilous Graph Benchmarks (\href{https://arxiv.org/abs/2606.17579}{arXiv:2606.17579}, Jun 2026)
 \end{itemize}
 }
 
 \section{Technical Skills}
-\cvitem{Agent / ML}{Agentic engineering, LLM APIs, function calling/tool use, guardrails, agent evaluation, PyTorch, PyG, GNNs, autoencoders, fraud-ring detection}
+\cvitem{Agent / ML}{Python, Agentic AI, LLMs, RAG, SFT/RLHF/RLVR, function calling/tool use, guardrails, agent evaluation, PyTorch, PyG, GNNs, fraud detection, quantitative systems}
 \cvitem{Data \& MLOps}{Spark / PySpark, Kafka, ClickHouse, Redis, Parquet, Docker, Kubernetes, ArgoCD, CI/CD, FastAPI / gRPC, MLflow}
 \cvitem{Cloud}{AWS (S3 / EC2 / ECR), cloud GPU workflows, Linux, Grafana, Prometheus, Loki}
 
